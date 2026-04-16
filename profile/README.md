@@ -8,12 +8,12 @@
 </div>
 
 ## Who we are
-We are an organisation with one mission - make AI accessible, practical and user friendly for everyone, at every age.
+We are an organisation with one mission - make modern technologies more accessible, practical and user friendly for everyone, at every age.
 
 ## What we stand for
-We believe that AI should be accessible to everyone, regardless of age, technical background or language proficiency.
+We believe that new technologies should be accessible to everyone, regardless of age, technical background or language proficiency and not only for technical experts.
 
-Our focus is creating tools that help older people use AI with confidence.
+Our focus is creating user-friendly tools that can help older people with everyday digital tasks — such as generating clear emails with AI, receiving simple discount notifications, and staying confident online.
 
 ## How we build
 
