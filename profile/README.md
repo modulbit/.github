@@ -1,6 +1,6 @@
 <div style="text-align: center;">
 
-<img src="logo.png" alt="modulBit logo" width="200"/>
+<img src="https://raw.githubusercontent.com/modulbit/.github/refs/heads/main/profile/logo.png" alt="modulBit logo" width="200"/>
 
 </div>
 
