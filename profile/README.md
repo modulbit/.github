@@ -11,7 +11,6 @@ We are an organisation with one mission - make modern technologies more accessib
 ## What we stand for
 
 We believe that new technologies should be accessible to everyone, regardless of age, technical background or language proficiency and not only for technical experts
-=======
 
 We are an organisation with one mission - make AI accessible, practical and user friendly for everyone, at every age.
 
